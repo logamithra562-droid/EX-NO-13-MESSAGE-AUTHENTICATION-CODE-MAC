@@ -54,12 +54,7 @@ int main()
 
 ## Output:
 <img width="1662" height="712" alt="image" src="https://github.com/user-attachments/assets/e002ce88-89b1-47ae-a405-b4849ee24058" />
-~~~
-Original Message: logamithra
-Secret Key: secretkey
-Generated MAC: 115940
-Message is authentic
-~~~
+
 
 ## Result:
 The program is executed successfully.
